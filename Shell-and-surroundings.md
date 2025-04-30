@@ -5,5 +5,6 @@
 *`ls`: lista dei file nella cartella in cui sei
 * `cd [folder]`: vai a una sottocartella rispetto alla cartella in cui sei. 
 > Se non inserisci niente al posto di folder, ritorna nella cartella più alta possibile
+
 > Se usi `cd ..`, ritorna alla cartella precedente
 * `ll` ti dà i nomi dei files e le loro date di creazione
