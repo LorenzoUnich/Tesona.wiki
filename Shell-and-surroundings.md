@@ -1,3 +1,5 @@
+Questa pagina è per me per futura memoria, di come si naviga una shell con ssh, sperando che tenendo qua le cose un po' mi ricordi...
+
 ## ssh (Secure Shell) 
 è un modo per connettere la tua shell dei comandi ad un computer remoto, con un protocollo criptografato. Dopo che hai inserito `ssh [username]` ti viene chiesta la password. Dopo di che sei dentro!
 
