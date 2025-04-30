@@ -2,7 +2,7 @@
 è un modo per connettere la tua shell dei comandi ad un computer remoto, con un protocollo criptografato. Dopo che hai inserito `ssh [username]` ti viene chiesta la password. Dopo di che sei dentro!
 
 ## Comandi base
-*`ls`: lista dei file nella cartella in cui sei
+* `ls`: lista dei file nella cartella in cui sei
 * `cd [folder]`: vai a una sottocartella rispetto alla cartella in cui sei. 
 > Se non inserisci niente al posto di folder, ritorna nella cartella più alta possibile
 
