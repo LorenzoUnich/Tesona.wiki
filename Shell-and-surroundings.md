@@ -11,6 +11,8 @@ Questa pagina è per me per futura memoria, di come si naviga una shell con ssh,
 > Se usi `cd ..`, ritorna alla cartella precedente
 * `ll` ti dà i nomi dei files e le loro date di creazione; just like `ls` but fancier.
 
+Se vuoi indicare la cartella attuale come quella da indicare in un path basta un `.`
+
 ## Scp (Copiare con SSH)
 
 Sei sul tuo dispositivo e vuoi copiare un file in remoto; in remoto, quando tu accedi hai un certo account (ad esempio _lori_) su un certo ip (esempio _111aaa.ru.it_). Quindi se voglio copiare un certo file con un percorso generico remoto , verso un percorso generico locale basta (lo so è incredibile per quanto è facile) 
