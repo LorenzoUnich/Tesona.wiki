@@ -6,11 +6,16 @@ Questa pagina è per me per futura memoria, di come si naviga una shell con ssh,
 ## Comandi base
 * `ls`: lista dei file nella cartella in cui sei
 * `cd [folder]`: vai a una sottocartella rispetto alla cartella in cui sei. 
+* `mkdir [name]`: ti fa una cartella con il nome [name]
+* `rm [filename]` rimuove il file con nome filename. Se è una cartella **vuota** devi usare invece `rmdir [foldername]`
 > Se non inserisci niente al posto di folder, ritorna nella cartella più alta possibile
 
 > Se usi `cd ..`, ritorna alla cartella precedente
 * `ll` ti dà i nomi dei files e le loro date di creazione; just like `ls` but fancier.
 * `pwd` dove sono come percorso in questo momento.
+
+### Opzioni
+Quando io eseguo un comando ci sono delle possibili opzioni
 
 Se vuoi indicare la cartella attuale come quella da indicare in un path basta un `.`
 
@@ -23,3 +28,6 @@ Sei sul tuo dispositivo e vuoi copiare un file in remoto; in remoto, quando tu a
 quindi nell'esempio di prima 
 
 `scp lori@111aaa.ru.it: Users\lori\altracartella\[filenameremoto] User\Desktop`
+
+> Domanda: se quindi sei già andato con `cd` nella cartella giusta, qual è il comando giusto per copiare nella cartella?
+> `scp lori@111aaa.ru.it: Users\lori\altracartella\[filenameremoto] .` !
