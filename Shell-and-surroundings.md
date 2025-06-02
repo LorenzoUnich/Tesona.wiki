@@ -24,6 +24,10 @@ Quando io eseguo un comando ci sono delle possibili opzioni, che completano il c
 
 Se vuoi indicare la cartella attuale come quella da indicare in un path basta un `.`
 
+## Comandi più avanzati
+
+* Per capire il peso di una cartella, usa `du -hs /path/to/directory`.
+
 ## Scp (Copiare con SSH)
 
 Sei sul tuo dispositivo e vuoi copiare un file in remoto; in remoto, quando tu accedi hai un certo account (ad esempio _lori_) su un certo ip (esempio _111aaa.ru.it_). Quindi se voglio copiare un certo file con un percorso generico remoto , verso un percorso generico locale basta (lo so è incredibile per quanto è facile) 
