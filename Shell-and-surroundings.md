@@ -21,6 +21,7 @@ Quando io eseguo un comando ci sono delle possibili opzioni, che completano il c
 * `-r` fai quest'azione ricorsivamente. Se devo ad esempio copiare una cartella che contiene più file questa cosa non è possibile farlo senza agigungere questa opzione (quindi `cp -r cartella_originale cartella_destinazione`)
 * `-a` all. A volte in ls non si vedono cartelle/files nascosti. Con `ls -a` li vedi tutti
 
+
 Se vuoi indicare la cartella attuale come quella da indicare in un path basta un `.`
 
 ## Scp (Copiare con SSH)
