@@ -40,3 +40,9 @@ quindi nell'esempio di prima
 
 > Domanda: se quindi sei già andato con `cd` nella cartella giusta, qual è il comando giusto per copiare nella cartella?
 > `scp lori@111aaa.ru.it: Users\lori\altracartella\[filenameremoto] .` !
+
+
+
+# Comandi più tipici di KM3NeT
+
+* `squeue` vedi i processi che sono in coda al momento
