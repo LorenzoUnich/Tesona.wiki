@@ -48,3 +48,4 @@ quindi nell'esempio di prima
 # Comandi più tipici di KM3NeT
 
 * `squeue` vedi i processi che sono in coda al momento
+* `scancel -u $USER` cancella tutti i job in coda
