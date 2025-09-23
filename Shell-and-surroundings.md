@@ -4,7 +4,7 @@ Questa pagina è per me per futura memoria, di come si naviga una shell con ssh,
 è un modo per connettere la tua shell dei comandi ad un computer remoto, con un protocollo criptografato. Dopo che hai inserito `ssh [username]` ti viene chiesta la password. Dopo di che sei dentro!
 
 ## Comandi base
-* `ls`: lista dei file nella cartella in cui sei. 
+* `ls`: lista dei file nella cartella in cui sei. Volendo, se nella cartella in cui sei c'è a sua volta una sottocartella, ad esempio `\subfolder`, allora `ls \subfolder` ti elenca direttamente quello che c'è nella sottocartella. 
 > Se vuoi che ti listi tutti i file con una certa estensione (ad esempio `.txt`) scrivi `ls *.txt` o se vuoi trovare file con più estensioni `*.{txt, py, .root} `
 * `cd [folder]`: vai a una sottocartella rispetto alla cartella in cui sei. 
 * `mkdir [name]`: ti fa una cartella con il nome [name]
