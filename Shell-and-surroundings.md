@@ -1,7 +1,7 @@
 Questa pagina è per me per futura memoria, di come si naviga una shell con ssh, sperando che tenendo qua le cose un po' mi ricordi...
 
 ## ssh (Secure Shell) 
-è un modo per connettere la tua shell dei comandi ad un computer remoto, con un protocollo criptografato. Dopo che hai inserito `ssh [username]` ti viene chiesta la password. Dopo di che sei dentro!
+è un modo per connettere la tua shell dei comandi ad un computer remoto, con un protocollo criptografato. Dopo che hai inserito `ssh [username]` ti viene chiesta la password. Dopo di che sei dentro! Se vuoi visualizzare più facilmente le immagini nelle cartelle del terminal (senza dovertele copiare ogni volta per vederle) puoi usare il comando  `ssh [username] -X`, e poi quando arrivi nella cartella con l'immagine (ad esempio `image.png`) fai `display image.png`, e si aprirà una finestra che ti mostra l'immagine.
 
 ## Comandi base
 * `ls`: lista dei file nella cartella in cui sei. Volendo, se nella cartella in cui sei c'è a sua volta una sottocartella, ad esempio `\subfolder`, allora `ls \subfolder` ti elenca direttamente quello che c'è nella sottocartella. 
