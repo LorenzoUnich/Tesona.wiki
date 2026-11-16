@@ -40,8 +40,11 @@ quindi nell'esempio di prima
 
 `scp lori@111aaa.ru.it: Users\lori\altracartella\[filenameremoto] User\Desktop`
 
+
 > Domanda: se quindi sei già andato con `cd` nella cartella giusta, qual è il comando giusto per copiare nella cartella?
 > `scp lori@111aaa.ru.it: Users\lori\altracartella\[filenameremoto] .` !
+
+C'è una versione più moderna di scp che è  _sftp_ . [Controlla qua](https://man7.org/linux/man-pages/man1/sftp.1.html).
 
 
 
